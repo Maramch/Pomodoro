@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_lavender">#F5EEFF</color>
+    <color name="primary_purple">#B69AE8</color>
+    <color name="secondary_yellow">#FFE59A</color>
+    <color name="accent_pink">#F6B6D2</color>
+    <color name="text_dark">#29213B</color>
+    <color name="text_soft">#6B5F85</color>
+    <color name="input_white">#FFFFFF</color>
+    <color name="ripple_light">#55FFFFFF</color>
+</resources>

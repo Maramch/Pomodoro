@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">focus club</string>
+
+    <!-- Header -->
+    <string name="app_title">focus club. ✳</string>
+    <string name="study_mode_label">STUDY MODE</string>
+    <string name="greeting">Hey, you!</string>
+    <string name="subtitle">Ready to lock in?</string>
+    <string name="supporting_text">Small steps, big main character energy.</string>
+
+    <!-- Illustration -->
+    <string name="illustration_description">Cute smiling study notebook sticker with sparkles</string>
+
+    <!-- Goal input -->
+    <string name="goal_title">What\'s the goal today?</string>
+    <string name="goal_hint">e.g. Finish my Java project...</string>
+
+    <!-- Button and footer -->
+    <string name="start_button">Let\'s focus ✨</string>
+    <string name="footer_text">made for your little wins ♡</string>
+
+    <!-- Messages -->
+    <string name="error_empty_goal">Add a goal first, even a tiny one counts ♡</string>
+    <string name="goal_saved">Locked in: %1$s ✨</string>
+    <!-- Timer screen -->
+    <string name="timer_chip">FOCUS TIME</string>
+    <string name="timer_goal_label">Your goal</string>
+    <string name="timer_initial">25:00</string>
+    <string name="status_running">Stay with it, you\'ve got this ✨</string>
+    <string name="status_paused">Paused, take a breath</string>
+    <string name="status_done">Session done! You did it 🎉</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_restart">Restart</string>
+    <string name="btn_finish">Finish</string>
+    <!-- Break screen -->
+    <string name="break_chip">BREAK TIME</string>
+    <string name="break_title">Take a breather</string>
+    <string name="break_subtitle">Stretch, sip some water, rest your eyes.</string>
+    <string name="break_next_label">Next up</string>
+    <string name="break_initial">05:00</string>
+    <string name="status_break">Break time, you earned it ✨</string>
+    <string name="btn_back_to_focus">Back to focus</string>
+</resources>

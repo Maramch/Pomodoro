@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Pink blob with white sticker edge -->
+    <path
+        android:fillColor="@color/accent_pink"
+        android:strokeColor="@color/input_white"
+        android:strokeWidth="6"
+        android:pathData="M20,120a100,100 0 1,0 200,0a100,100 0 1,0 -200,0z" />
+
+    <!-- Notebook cover -->
+    <path
+        android:fillColor="@color/secondary_yellow"
+        android:strokeColor="@color/text_dark"
+        android:strokeWidth="4"
+        android:pathData="M75,70 H165 A10,10 0 0 1 175,80 V170 A10,10 0 0 1 165,180 H75 A10,10 0 0 1 65,170 V80 A10,10 0 0 1 75,70 Z" />
+
+    <!-- Binding strip -->
+    <path
+        android:fillColor="@color/primary_purple"
+        android:strokeColor="@color/text_dark"
+        android:strokeWidth="4"
+        android:pathData="M75,70 H88 V180 H75 A10,10 0 0 1 65,170 V80 A10,10 0 0 1 75,70 Z" />
+
+    <!-- Eyes -->
+    <path
+        android:fillColor="@color/text_dark"
+        android:pathData="M108,110a4,4 0 1,0 8,0a4,4 0 1,0 -8,0z" />
+    <path
+        android:fillColor="@color/text_dark"
+        android:pathData="M134,110a4,4 0 1,0 8,0a4,4 0 1,0 -8,0z" />
+
+    <!-- Cheeks -->
+    <path
+        android:fillColor="@color/accent_pink"
+        android:pathData="M99,124a5,5 0 1,0 10,0a5,5 0 1,0 -10,0z" />
+    <path
+        android:fillColor="@color/accent_pink"
+        android:pathData="M141,124a5,5 0 1,0 10,0a5,5 0 1,0 -10,0z" />
+
+    <!-- Smile -->
+    <path
+        android:strokeColor="@color/text_dark"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M113,124 Q125,137 137,124" />
+
+    <!-- Doodle text lines -->
+    <path
+        android:strokeColor="@color/primary_purple"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M100,152 H150" />
+    <path
+        android:strokeColor="@color/primary_purple"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M100,166 H132" />
+
+    <!-- Sparkles -->
+    <path
+        android:fillColor="@color/primary_purple"
+        android:strokeColor="@color/text_dark"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M188,40 L193,54 L207,59 L193,64 L188,78 L183,64 L169,59 L183,54 Z" />
+    <path
+        android:fillColor="@color/secondary_yellow"
+        android:strokeColor="@color/text_dark"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M52,52 L55,62 L65,66 L55,70 L52,80 L49,70 L39,66 L49,62 Z" />
+</vector>
